@@ -48,5 +48,8 @@
 ## Horas de estudos x notas de exames 
 <img width="1061" height="821" alt="image" src="https://github.com/user-attachments/assets/8c325ebc-9760-42bd-ad07-a00de4f7a908" />
 
+## Estabelecimentos de Saúde no Estado de São Paulo
+<img width="1279" height="644" alt="image" src="https://github.com/user-attachments/assets/b74dbee5-72b9-41b6-b4ea-a2fe8a5dbb85" />
+
 
 ##
