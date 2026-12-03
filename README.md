@@ -45,4 +45,8 @@
 <img width="1088" height="633" alt="image" src="https://github.com/user-attachments/assets/4f38db33-44bb-4cd5-9bdf-1545e8a0663f" />
 
 
+## Horas de estudos x notas de exames 
+<img width="1061" height="821" alt="image" src="https://github.com/user-attachments/assets/8c325ebc-9760-42bd-ad07-a00de4f7a908" />
 
+
+##
